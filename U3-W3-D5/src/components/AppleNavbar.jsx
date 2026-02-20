@@ -14,9 +14,9 @@ import { Col, Row } from "react-bootstrap";
 function AppleNavbar() {
   return (
     <Navbar expand="lg" className="backgroundnavtop p-0">
-      <Container fluid className="mt-2 mb-2">
+      <Container fluid className="mb-2 pt-2">
         <Row className="align-content-center flex-fill ">
-          <Col md={4} className=" text-center mt-2 d-sm-none d-md-block">
+          <Col md={4} className=" text-center mt-2 d-none d-md-block">
             <IoShuffle className="fs-5 text-secondary me-2" />
             <IoPlayBack className="fs-4 text-secondary me-2" />
             <IoPlay className="fs-3 text-secondary me-2" />
@@ -24,14 +24,20 @@ function AppleNavbar() {
             <IoRepeat className="fs-5 text-secondary " />
           </Col>
           <Col sm={12} md={6}>
-            <button className="MusicButton applemusicbg border-0 p-2">
+            <button className="MusicButton applemusicbg border-0 p-2 ">
               <IoIosMusicalNotes className="fs-3 Music" />
             </button>
             <button className=" border-0 AppleButton p-2">
               <img className="Apple" src="../src/assets/apple.svg" alt="" />
             </button>
           </Col>
-          <Col lg={3}></Col>
+          <Col lg={2}>
+            <button variant="danger" className="btn d-flex align-items-center gap-2 px-2 px-md-3">
+              <span className="fw-bold d-none d-md-inline" style={{ fontSize: "13px" }}>
+                Accedi
+              </span>
+            </button>
+          </Col>
         </Row>
       </Container>
     </Navbar>

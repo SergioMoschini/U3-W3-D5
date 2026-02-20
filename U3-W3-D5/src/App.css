@@ -63,3 +63,11 @@
   color: #ff2d55;
   background-color: #2c2c2c;
 }
+
+.btn {
+  background-color: #fa233b !important;
+  border: none;
+  padding-top: 4px;
+  padding-bottom: 4px;
+  border-radius: 4px;
+}

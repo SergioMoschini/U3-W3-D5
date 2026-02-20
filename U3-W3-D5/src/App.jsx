@@ -23,7 +23,7 @@ function App() {
 
           <Col md={9} lg={10} className="p-0">
             <Row>
-              <Col lg={12} className="backgroundnavbar px-0 mt-2 pt-1">
+              <Col lg={12} className="backgroundnavbar px-0 pt-1">
                 <AppleNavbar />
               </Col>
               <Row className="scrollable">

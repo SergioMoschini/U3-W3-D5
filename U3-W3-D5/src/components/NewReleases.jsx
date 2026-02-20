@@ -36,7 +36,7 @@ class NewReleases extends Component {
 
         {this.state.newSingle.map((news) => {
           return (
-            <Col lg={2} className="mx-2 my-3" key={news.id}>
+            <Col sm={3} lg={2} className="mx-2 my-3" key={news.id}>
               <div>
                 <img src={news.album.cover_medium} alt="" className="img-fluid" />
               </div>
